@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(qmake)",
+      "Bash(make)",
+      "Bash(git add:*)"
+    ]
+  }
+}
