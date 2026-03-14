@@ -46,3 +46,8 @@ ffmpeg/bin/*.exe
 *.log
 *.tmp
 *~
+
+# IDE 本地配置（不共享）
+.claude/
+.vscode/
+.idea/
